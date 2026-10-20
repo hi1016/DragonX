@@ -414,6 +414,24 @@
     }
   }
 
+  var mapPins = $$("#coverage .map-pin");
+  if (mapPins.length) {
+    mapPins.concat($$("#coverage .country-cols [data-place]")).forEach(function (el) {
+      var place = el.getAttribute("data-place");
+      function paint(on) {
+        $$('#coverage [data-place="' + place + '"]').forEach(function (node) {
+          node.classList.toggle("is-hot", on);
+        });
+        var coverage = $("#coverage");
+        if (coverage) coverage.classList.toggle("is-marking", !!$("#coverage .is-hot"));
+      }
+      el.addEventListener("mouseenter", function () { paint(true); });
+      el.addEventListener("mouseleave", function () { paint(false); });
+      el.addEventListener("focusin", function () { paint(true); });
+      el.addEventListener("focusout", function () { paint(false); });
+    });
+  }
+
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
       if (videoModal) videoModal.hidden = true;

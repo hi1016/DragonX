@@ -190,7 +190,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   max-width: none;
   object-fit: cover;
   object-position: 72% 42%;
-  transform: scale(1.08);
+  transform: scale(1.38);
   animation: sky-drift 32s ease-in-out infinite alternate;
 }
 .ember {
@@ -307,10 +307,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .page-hero {
   background:
-    linear-gradient(180deg, rgba(12, 6, 6, 0.32), rgba(18, 8, 8, 0.7)),
-    url("../images/dragon-sky-dusk.png") center 28% / cover no-repeat;
+    linear-gradient(100deg, rgba(10, 6, 6, 0.78) 0%, rgba(18, 8, 8, 0.46) 46%, rgba(18, 8, 8, 0.18) 100%),
+    url("../images/dragon-sky-dusk.png") 68% 22% / 175% auto no-repeat;
   color: var(--ink);
-  padding: 64px 0 20px;
+  padding: 72px 0 36px;
+  min-height: 280px;
 }
 .hero::before, .page-hero::before { content: none; }
 .hero-routes {
@@ -463,8 +464,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hero .checks li:nth-child(3) { animation-delay: 0.24s; }
 .hero .checks li:nth-child(4) { animation-delay: 0.36s; }
 @keyframes sky-drift {
-  from { transform: scale(1.08) translate3d(0, 0, 0); }
-  to { transform: scale(1.16) translate3d(-2.5%, -1.5%, 0); }
+  from { transform: scale(1.38) translate3d(0, 0, 0); }
+  to { transform: scale(1.48) translate3d(-2.5%, -1.5%, 0); }
 }
 @keyframes ember-rise {
   0% { transform: translate3d(0, 12px, 0); opacity: 0; }
@@ -630,7 +631,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .perks {
   background:
     linear-gradient(180deg, rgba(12, 6, 6, 0.42), rgba(70, 16, 14, 0.48)),
-    url("../images/dragon-sky-dusk.png") center 40% / cover no-repeat;
+    url("../images/dragon-sky-dusk.png") center 32% / 165% auto no-repeat;
   color: #fff;
   text-align: left;
 }
@@ -707,7 +708,64 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: 6px 12px;
   border-radius: 999px;
 }
+.world-map { position: relative; }
 .map-card img { width: 100%; height: auto; display: block; }
+.map-pins {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.map-pin { position: absolute; width: 0; height: 0; }
+.map-pin button {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.map-pin button::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--crimson);
+  border: 1.5px solid #fff4e0;
+  box-shadow: 0 0 0 2px rgba(242, 193, 74, 0.9);
+}
+.map-pin button span {
+  position: absolute;
+  left: calc(100% - 4px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 3px 8px;
+  border: 1px solid rgba(242, 193, 74, 0.7);
+  background: #120c0b;
+  color: var(--ink);
+  font: 700 12px/1.2 var(--font);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+.map-pin.tip-w button span { left: auto; right: calc(100% - 4px); }
+.map-pin button:hover span,
+.map-pin button:focus-visible span,
+.map-pin.is-hot button span { opacity: 1; }
+.map-pin:hover,
+.map-pin:focus-within,
+.map-pin.is-hot { z-index: 2; }
+#coverage.is-marking .map-pin { opacity: 0.4; }
+#coverage.is-marking .map-pin.is-hot { opacity: 1; }
+#coverage .country-cols li.is-hot { border-color: var(--primary); color: var(--primary); }
 .device-cluster { position: relative; min-height: 280px; }
 .green-laptop, .mini-phone, .tower, .pad { position: absolute; border-radius: 8px; }
 .green-laptop { width: 320px; height: 190px; left: 30px; top: 40px; background: var(--primary); display: grid; place-items: center; color: var(--on-primary); }
@@ -1014,7 +1072,7 @@ textarea { min-height: 120px; resize: vertical; }
   padding: 56px max(8vw, 96px) 80px;
   background:
     linear-gradient(165deg, rgba(12, 6, 6, 0.16), rgba(18, 8, 8, 0.58)),
-    url("../images/dragon-sky-gold.png") left center / min(46vw, 560px) auto no-repeat,
+    url("../images/dragon-sky-gold.png") left center / min(68vw, 860px) auto no-repeat,
     var(--paper);
 }
 .auth-card { width: min(440px, 100%); }
@@ -1200,13 +1258,13 @@ body[data-page="home"] .hero .btn-solid::after {
   pointer-events: none;
 }
 body[data-page="home"] .perk svg { animation: perk-swing 2.8s ease-in-out infinite; }
-body[data-page="home"] #coverage .map-card circle {
-  transform-box: fill-box;
-  transform-origin: center;
+body[data-page="home"] #coverage .map-pin button::before {
   animation: pin-pulse 2.2s ease-in-out infinite;
 }
-body[data-page="home"] #coverage .map-card circle:nth-child(3n) { animation-delay: -0.7s; }
-body[data-page="home"] #coverage .map-card circle:nth-child(3n+1) { animation-delay: -1.4s; }
+body[data-page="home"] #coverage .map-pin:nth-child(3n) button::before { animation-delay: -0.7s; }
+body[data-page="home"] #coverage .map-pin:nth-child(3n+1) button::before { animation-delay: -1.4s; }
+body[data-page="home"] #coverage .map-pin.is-hot button::before,
+body[data-page="home"] #coverage .map-pin:hover button::before { animation: none; transform: scale(1.45); }
 body[data-page="home"] .stars { display: inline-block; animation: star-glow 1.6s ease-in-out infinite; }
 body[data-page="home"] .price-card.featured {
   box-shadow: 0 0 0 1px rgba(242, 193, 74, 0.4);
@@ -1238,8 +1296,8 @@ body[data-page="home"] .price-card.featured.reveal.in {
   50% { transform: rotate(-8deg); }
 }
 @keyframes pin-pulse {
-  0%, 100% { transform: scale(1); opacity: 0.75; }
-  50% { transform: scale(1.45); opacity: 1; }
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 2px rgba(242, 193, 74, 0.9); }
+  50% { transform: scale(1.45); box-shadow: 0 0 0 2px rgba(242, 193, 74, 0.9), 0 0 0 7px rgba(242, 193, 74, 0); }
 }
 @keyframes star-glow {
   0%, 100% { opacity: 0.55; }
@@ -1264,7 +1322,7 @@ body[data-page="home"] .price-card.featured.reveal.in {
   body[data-page="home"] .play,
   body[data-page="home"] .hero .btn-solid::after,
   body[data-page="home"] .perk svg,
-  body[data-page="home"] #coverage .map-card circle,
+  body[data-page="home"] #coverage .map-pin button::before,
   body[data-page="home"] .stars,
   body[data-page="home"] .price-card.featured,
   body[data-page="home"] .reveal.in { animation: none; }
