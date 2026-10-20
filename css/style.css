@@ -1066,16 +1066,21 @@ textarea { min-height: 120px; resize: vertical; }
 .banner { background: var(--tint); color: var(--link); border: 0; border-left: 4px solid var(--crimson); padding: 12px 14px; border-radius: 0; }
 .banner.warn { background: #3a2a16; color: #f3e2b8; border-left-color: var(--primary); }
 .auth-wrap {
-  min-height: 70vh;
+  min-height: calc(100vh - var(--header-h));
   display: grid;
-  place-items: center end;
-  padding: 56px max(8vw, 96px) 80px;
-  background:
-    linear-gradient(165deg, rgba(12, 6, 6, 0.16), rgba(18, 8, 8, 0.58)),
-    url("../images/dragon-sky-gold.png") left center / min(68vw, 860px) auto no-repeat,
-    var(--paper);
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 440px);
+  align-items: stretch;
+  gap: 28px;
+  padding: 28px max(4vw, 32px) 48px max(3vw, 24px);
+  background: var(--paper);
 }
-.auth-card { width: min(440px, 100%); }
+.auth-art {
+  min-height: 420px;
+  background:
+    linear-gradient(90deg, rgba(18, 12, 11, 0) 68%, var(--paper) 100%),
+    url("../images/dragon-sky-gold.png") 46% 22% / cover no-repeat;
+}
+.auth-card { width: 100%; align-self: center; }
 .auth-card h1 { font-size: 34px; }
 .faq-item { border-bottom: 1px solid var(--line); }
 .faq-item button {
@@ -1205,7 +1210,22 @@ textarea { min-height: 120px; resize: vertical; }
   .biz-link { position: static; }
   .price-grid { grid-template-columns: 1fr; }
   .map-card { order: 0; }
-  .auth-wrap { background: var(--paper); place-items: center; padding: 36px 0 64px; }
+  .auth-wrap {
+    grid-template-columns: 1fr;
+    gap: 0;
+    min-height: 0;
+    padding: 0 0 48px;
+    background: var(--paper);
+  }
+  .auth-art {
+    min-height: 220px;
+    height: 36vh;
+    max-height: 300px;
+    background:
+      linear-gradient(180deg, rgba(18, 12, 11, 0) 58%, var(--paper) 100%),
+      url("../images/dragon-sky-gold.png") 50% 16% / cover no-repeat;
+  }
+  .auth-card { width: min(440px, calc(100% - 32px)); margin: 4px auto 0; }
   .seen .container { flex-direction: column; align-items: flex-start; gap: 10px; }
   .logo-row { justify-content: flex-start; }
   .stat-row { grid-template-columns: 1fr; }
