@@ -266,7 +266,7 @@
 
   $$("[data-video]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      $("#video-title").textContent = btn.getAttribute("data-video") || "How Dragon VPN works";
+      $("#video-title").textContent = btn.getAttribute("data-video") || "How DragonX-Fast VPN works";
       $("#video-modal").hidden = false;
     });
   });

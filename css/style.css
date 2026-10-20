@@ -1,18 +1,19 @@
 @import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap");
 
 :root {
-  --primary: #e0b44a;
-  --primary-dark: #a67c22;
-  --on-primary: #1a1208;
-  --link: #f0d48a;
-  --ink: #fff6e8;
-  --muted: #eadcc8;
-  --line: rgba(224, 180, 74, 0.34);
-  --paper: #2a1f1a;
-  --card: #3a2c24;
-  --gray: #4a382e;
-  --footer: #1c1512;
-  --tint: #5a3a28;
+  --primary: #f2c14a;
+  --primary-dark: #c48a1a;
+  --on-primary: #1a0c08;
+  --crimson: #c4232a;
+  --link: #ffe08a;
+  --ink: #fff4e0;
+  --muted: #e4d0b4;
+  --line: rgba(242, 193, 74, 0.4);
+  --paper: #120c0b;
+  --card: #241412;
+  --gray: #3a1c1a;
+  --footer: #090707;
+  --tint: #5c1a1c;
   --header-h: 68px;
   --font: "Source Sans 3", "Segoe UI", sans-serif;
   --serif: "Source Serif 4", Georgia, serif;
@@ -164,7 +165,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .hero, .page-hero { position: relative; overflow: hidden; }
 .hero {
-  background: #3a2a22;
+  background: #12080a;
   color: #fff;
   padding: 36px 0 48px;
 }
@@ -173,7 +174,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: linear-gradient(100deg, rgba(42, 28, 22, 0.72) 0%, rgba(42, 28, 22, 0.4) 46%, rgba(42, 28, 22, 0.08) 100%);
+  background: linear-gradient(100deg, rgba(10, 6, 6, 0.78) 0%, rgba(28, 10, 8, 0.38) 44%, rgba(90, 28, 12, 0.06) 100%);
   pointer-events: none;
 }
 .sky {
@@ -306,7 +307,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .page-hero {
   background:
-    linear-gradient(180deg, rgba(48, 32, 24, 0.28), rgba(42, 31, 26, 0.78)),
+    linear-gradient(180deg, rgba(12, 6, 6, 0.32), rgba(18, 8, 8, 0.7)),
     url("../images/dragon-sky-dusk.png") center 28% / cover no-repeat;
   color: var(--ink);
   padding: 64px 0 20px;
@@ -536,7 +537,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .logo-row { display: flex; justify-content: flex-end; gap: 0; align-items: center; flex-wrap: wrap; flex: 1; padding: 0; }
 .wordmark {
-  color: #d7c4a4;
+  color: #f0d7a4;
   font-weight: 400;
   font-size: 16px;
   font-family: var(--serif);
@@ -557,7 +558,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   display: block;
   width: 42px;
   height: 3px;
-  background: var(--primary);
+  background: linear-gradient(90deg, var(--crimson), var(--primary));
   margin-top: 12px;
 }
 .subcenter { text-align: left; color: var(--muted); max-width: 46ch; }
@@ -628,7 +629,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .perks {
   background:
-    linear-gradient(180deg, rgba(58, 32, 26, 0.55), rgba(42, 28, 22, 0.62)),
+    linear-gradient(180deg, rgba(12, 6, 6, 0.42), rgba(70, 16, 14, 0.48)),
     url("../images/dragon-sky-dusk.png") center 40% / cover no-repeat;
   color: #fff;
   text-align: left;
@@ -695,7 +696,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .world-grid { grid-template-columns: 1.05fr 0.95fr; }
 .apps-grid { grid-template-columns: 1fr; }
 .world-grid h2, .apps-copy h2, .speed-copy h2 { text-align: left; }
-.map-card { order: -1; background: #241913; border: 1px solid var(--line); padding: 16px 18px; }
+.map-card { order: -1; background: #090707; border: 1px solid var(--line); padding: 16px 18px; }
 .country-cols { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
 .country-cols li {
   font-weight: 600;
@@ -759,6 +760,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: #fff;
   padding: 32px;
   border: 0;
+  border-top: 3px solid var(--crimson);
 }
 .review-card:first-child p,
 .review-card:first-child .who,
@@ -795,7 +797,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .price-card.featured {
   background: var(--footer);
   color: #fff;
-  border-color: var(--footer);
+  border-color: rgba(242, 193, 74, 0.45);
+  border-top: 3px solid var(--crimson);
 }
 .price-card.featured h3,
 .price-card.featured .amount,
@@ -845,7 +848,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   justify-content: space-between;
   gap: 28px;
   padding: 28px 0 22px;
-  border-bottom: 1px solid rgba(224, 180, 74, 0.28);
+  border-bottom: 1px solid rgba(242, 193, 74, 0.28);
 }
 .foot-brand { flex: 0 0 auto; }
 .foot-brand img {
@@ -892,7 +895,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   flex-wrap: wrap;
   margin-top: 18px;
   padding-top: 18px;
-  border-top: 1px solid rgba(224, 180, 74, 0.28);
+  border-top: 1px solid rgba(242, 193, 74, 0.28);
   align-items: flex-end;
   padding-right: 76px;
 }
@@ -1002,7 +1005,7 @@ input, select, textarea {
 }
 textarea { min-height: 120px; resize: vertical; }
 .help, .notice { color: var(--muted); font-size: 14px; }
-.banner { background: var(--tint); color: var(--primary-dark); border: 0; border-left: 4px solid var(--primary); padding: 12px 14px; border-radius: 0; }
+.banner { background: var(--tint); color: var(--link); border: 0; border-left: 4px solid var(--crimson); padding: 12px 14px; border-radius: 0; }
 .banner.warn { background: #3a2a16; color: #f3e2b8; border-left-color: var(--primary); }
 .auth-wrap {
   min-height: 70vh;
@@ -1010,7 +1013,7 @@ textarea { min-height: 120px; resize: vertical; }
   place-items: center end;
   padding: 56px max(8vw, 96px) 80px;
   background:
-    linear-gradient(165deg, rgba(48, 32, 24, 0.12), rgba(42, 28, 22, 0.62)),
+    linear-gradient(165deg, rgba(12, 6, 6, 0.16), rgba(18, 8, 8, 0.58)),
     url("../images/dragon-sky-gold.png") left center / min(46vw, 560px) auto no-repeat,
     var(--paper);
 }
@@ -1206,7 +1209,7 @@ body[data-page="home"] #coverage .map-card circle:nth-child(3n) { animation-dela
 body[data-page="home"] #coverage .map-card circle:nth-child(3n+1) { animation-delay: -1.4s; }
 body[data-page="home"] .stars { display: inline-block; animation: star-glow 1.6s ease-in-out infinite; }
 body[data-page="home"] .price-card.featured {
-  box-shadow: 0 0 0 1px rgba(224, 180, 74, 0.35);
+  box-shadow: 0 0 0 1px rgba(242, 193, 74, 0.4);
   animation: gold-glow 3s ease-in-out infinite;
 }
 body[data-page="home"] .reveal { opacity: 0; }
@@ -1223,8 +1226,8 @@ body[data-page="home"] .price-card.featured.reveal.in {
   50% { transform: translateY(-6px); }
 }
 @keyframes play-pulse {
-  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(224, 180, 74, 0.35); }
-  50% { transform: scale(1.06); box-shadow: 0 0 0 10px rgba(224, 180, 74, 0); }
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(242, 193, 74, 0.4); }
+  50% { transform: scale(1.06); box-shadow: 0 0 0 10px rgba(242, 193, 74, 0); }
 }
 @keyframes sheen {
   0%, 58% { transform: translateX(-130%); }
@@ -1243,8 +1246,8 @@ body[data-page="home"] .price-card.featured.reveal.in {
   50% { opacity: 1; }
 }
 @keyframes gold-glow {
-  0%, 100% { box-shadow: 0 0 0 1px rgba(224, 180, 74, 0.25); }
-  50% { box-shadow: 0 0 26px 2px rgba(224, 180, 74, 0.45); }
+  0%, 100% { box-shadow: 0 0 0 1px rgba(242, 193, 74, 0.28); }
+  50% { box-shadow: 0 0 26px 2px rgba(196, 35, 42, 0.45); }
 }
 
 @media (prefers-reduced-motion: reduce) {
