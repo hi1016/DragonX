@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tools | Dragon VPN</title>
+  <meta name="description" content="Dragon VPN checks you can run here: public address, leak notes, and a local password meter.">
+  <link rel="icon" href="images/dragon-seal.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tools">
+  <div id="site-header"></div>
+  <script src="js/header.js"></script>
+  <main id="content">
+    <section class="page-hero"><div class="container"><h1>Extra tools</h1><p>Checks you can run in this browser. Nothing here looks at anyone else’s machine.</p></div></section>
+    <section class="block"><div class="container card-grid">
+      <article class="card" id="ip"><h3>Show my address</h3><p>Asks a public lookup for the address it sees.</p><button class="btn btn-solid" type="button" id="ip-btn">Look up address</button><p id="ip-out" class="help"></p></article>
+      <article class="card" id="leak"><h3>Leak notes</h3><p>A leak check compares your public address, DNS, and WebRTC address. On this sample, compare the result with the city you picked in a real client. If they differ, the tunnel is not the path in use.</p></article>
+      <article class="card" id="password"><h3>Password strength</h3><p>Checked only on this page. The value is not sent anywhere.</p><input id="password-check" type="password" placeholder="Type a sample password" autocomplete="new-password"><div class="meter" aria-hidden="true"><span id="meter"></span></div><p id="pass-label" class="help">Type to gauge strength on this page</p></article>
+      <article class="card" id="ports"><h3>Port notes</h3><p>An inbound port is switched on per device from the member area, on cities that allow it. This page does not probe ports on any host.</p></article>
+      <article class="card" id="ipv6"><h3>IPv6 check</h3><p>If a network gives you an IPv6 address while the VPN only covers IPv4, traffic can leave outside the tunnel. Dragon VPN apps close that path while connected. This browser page cannot flip it for you.</p></article>
+      <article class="card" id="dns"><h3>DNS check</h3><p>While Dragon VPN is connected, name lookups should go to Dragon VPN resolvers. If a leak check shows your provider’s resolvers, reconnect with App Guard on.</p></article>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

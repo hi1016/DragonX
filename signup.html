@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up | Dragon VPN</title>
+  <meta name="description" content="Open a Dragon VPN sample account and pick a plan.">
+  <link rel="icon" href="images/dragon-seal.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="signup">
+  <div id="site-header"></div>
+  <script src="js/header.js"></script>
+  <main id="content" class="auth-wrap">
+    <form class="auth-card form" id="signup-form">
+      <h1>Open your Dragon VPN account</h1>
+      <p class="help">Checkout is only a sample. Do not use a password you use elsewhere. It stays in this browser alone.</p>
+      <p class="help" id="platform-note" hidden></p>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+      <label>Plan
+        <select name="plan">
+          <option value="month">1 month · $26</option>
+          <option value="year">1 year · $168</option>
+          <option value="year2" selected>2 years · $276</option>
+          <option value="business">Business · ask the desk</option>
+          <option value="vip">VIP · $22 / month</option>
+        </select>
+      </label>
+      <button class="btn btn-solid" type="submit">Save account</button>
+      <p class="banner" id="signup-msg" hidden></p>
+      <p>Already have one? <a class="text-link" href="login.html">Sign in</a></p>
+    </form>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

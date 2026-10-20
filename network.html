@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network | Dragon VPN</title>
+  <meta name="description" content="Dragon VPN locations, speed notes, private addresses, and two-hop paths.">
+  <link rel="icon" href="images/dragon-seal.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="network">
+  <div id="site-header"></div>
+  <script src="js/header.js"></script>
+  <main id="content">
+    <section class="page-hero"><div class="container"><h1>Server map</h1><p>110 cities in 44 countries. The figures below are sample lab notes, not a live speed test.</p></div></section>
+    <section class="block" id="speed"><div class="container">
+      <h2>Why the line stays quick</h2>
+      <p class="prose">Each location runs on a machine we own, not a crowded slice. Evening throughput stays closer to the line you already pay your provider for.</p>
+      <table>
+        <thead><tr><th>Path</th><th>Sample download</th><th>Sample delay</th></tr></thead>
+        <tbody>
+          <tr><td>Seattle → Tokyo</td><td>174 Mbps</td><td>108 ms</td></tr>
+          <tr><td>Amsterdam → Frankfurt</td><td>460 Mbps</td><td>14 ms</td></tr>
+          <tr><td>Singapore → Sydney</td><td>228 Mbps</td><td>96 ms</td></tr>
+        </tbody>
+      </table>
+      <h2 id="dedicated" style="margin-top:32px">A private address</h2>
+      <p>That address stays yours. Remote desktops and services that allow-list an IP stop seeing a shared exit. VIP includes one. Other plans can add it.</p>
+      <h2 id="multihop" style="margin-top:32px">Two-hop paths</h2>
+      <p>A two-hop path enters in one country and leaves in another. Use it when you want those two points apart. It costs some speed, and the app says so before you connect.</p>
+      <h2 style="margin-top:32px">Further cities</h2>
+      <ul class="country-cols">
+        <li>Singapore</li><li>Australia</li><li>South Korea</li><li>United Arab Emirates</li>
+        <li>South Africa</li><li>Mexico</li><li>Poland</li><li>Hong Kong</li>
+      </ul>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
