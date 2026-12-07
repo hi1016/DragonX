@@ -42,7 +42,7 @@
     '<li class="has-sub">',
     '<button type="button" aria-expanded="false">Download <span class="caret">▾</span></button>',
     '<div class="dropdown">',
-    '<a href="apps/DragonX-Fast%20VPN%20Setup.exe" download="DragonX-Fast VPN Setup-20261207120815.exe">Windows client</a>',
+    '<a href="apps/DragonX-Fast%20VPN%20Setup-20261207120815.exe" download="DragonX-Fast VPN Setup-20261207120815.exe">Windows client</a>',
     '<a href="download.html#macos">macOS client</a>',
     '<a href="download.html#ios">iPhone and iPad</a>',
     '<a href="apps/DragonX-FastVPN.tar.gz" download="DragonX-FastVPN.tar.gz">Linux client</a>',

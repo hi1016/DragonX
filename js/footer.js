@@ -35,7 +35,7 @@
     '<a href="tools.html#ipv6">IPv6 check</a>',
     '<a href="tools.html#dns">DNS check</a></div>',
     "<div><h4>Download</h4>",
-    '<a href="apps/DragonX-Fast%20VPN%20Setup.exe" download="DragonX-Fast VPN Setup-20261207120815.exe">Windows</a>',
+    '<a href="apps/DragonX-Fast%20VPN%20Setup-20261207120815.exe" download="DragonX-Fast VPN Setup-20261207120815.exe">Windows</a>',
     '<a href="download.html#macos">macOS</a>',
     '<a href="apps/DragonX-FastVPN.tar.gz" download="DragonX-FastVPN.tar.gz">Linux</a>',
     '<a href="download.html#ios">iOS (iPhone / iPad)</a>',
