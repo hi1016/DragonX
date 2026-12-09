@@ -39,7 +39,7 @@
     '<a href="download.html#macos">macOS</a>',
     '<a href="apps/DragonX-FastVPN.tar.gz" download="DragonX-FastVPN.tar.gz">Linux</a>',
     '<a href="download.html#ios">iOS (iPhone / iPad)</a>',
-    '<a href="apps/dragonx_v1.0.0-release.apk" download="dragonx_v1.0.0-release.apk">Android</a>',
+    '<a href="apps/dragonx_v1.0.1-release.apk" download="dragonx_v1.0.1-release.apk">Android</a>',
     '<a href="download.html#router">Routers</a>',
     "<h4>Partners</h4>",
     '<a href="partners.html#affiliates">Affiliates</a>',

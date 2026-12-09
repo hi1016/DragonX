@@ -46,7 +46,7 @@
     '<a href="download.html#macos">macOS client</a>',
     '<a href="download.html#ios">iPhone and iPad</a>',
     '<a href="apps/DragonX-FastVPN.tar.gz" download="DragonX-FastVPN.tar.gz">Linux client</a>',
-    '<a href="apps/dragonx_v1.0.0-release.apk" download="dragonx_v1.0.0-release.apk">Android client</a>',
+    '<a href="apps/dragonx_v1.0.1-release.apk" download="dragonx_v1.0.1-release.apk">Android client</a>',
     '<a href="download.html#router">Router applet</a>',
     "</div></li>",
     '<li><a class="' + (page === "pricing" ? "active" : "") + '" href="pricing.html">Pricing</a></li>',
